@@ -1,0 +1,12 @@
+{
+  "name":"Codex 实践营：从入门到交付",
+  "short_name":"Codex 实践营",
+  "description":"由浅入深学习 Codex 的中文实践培训软件",
+  "start_url":"./index.html",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#f3f0e8",
+  "theme_color":"#071a18",
+  "lang":"zh-CN",
+  "icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
